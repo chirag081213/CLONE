@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smartphone Deals</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f9fc;
+      margin: 0;
+      padding: 20px;
+    }
+
+    h1 {
+      text-align: center;
+      color: #222;
+      margin-bottom: 30px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    .card {
+      background: #e6f6fa;
+      border-radius: 15px;
+      padding: 20px;
+      text-align: center;
+      position: relative;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .card:hover {
+      transform: translateY(5px);
+      box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+    }
+
+    .brand {
+      font-weight: bold;
+      font-size: 18px;
+      margin-bottom: 8px;
+      color: #0066cc;
+    }
+
+    .info {
+      font-size: 14px;
+      color: #333;
+      margin-bottom: 8px;
+    }
+
+    .phone-img {
+      width: 120px;
+      height: auto;
+      margin: 10px auto;
+      display: block;
+    }
+
+    .price {
+      font-size: 18px;
+      font-weight: bold;
+      color: #e60000;
+      margin: 10px 0;
+    }
+
+    .old-price {
+      text-decoration: line-through;
+      font-size: 14px;
+      color: #777;
+      margin-left: 6px;
+    }
+
+    .tag {
+      position: absolute;
+      top: 12px;
+      right: 12px;
+      background: rgba(255, 217, 0, 0.89);
+      color: #222;
+      font-size: 12px;
+      font-weight: bold;
+      padding: 4px 8px;
+      border-radius: 6px;
+    }
+  </style>
+</head>
+<body>
+  <h1>Smartphone</h1>
+  <div class="grid">
+
+    <div class="card">
+      <div class="brand">realme</div>
+      <div class="info">IP69 + 6000mAh battery</div>
+      <div class="price">₹12,499 <span class="old-price">₹16,999</span></div>
+    </div>
+
+    <div class="card">
+      <div class="brand">vivo</div>
+      <div class="info">Segment Biggest Battery</div>
+      <div class="price">₹9,499 <span class="old-price">₹13,999</span></div>
+    </div>
+
+    <div class="card">
+      <div class="brand">motorola</div>
+      <div class="info">SD 6s Gen 3 | 8GB</div>
+      <div class="price">₹10,999 <span class="old-price">₹14,999</span></div>
+    </div>
+
+    <div class="card">
+      <div class="brand">OPPO</div>
+      <div class="info">Toughest 5G Phone under 15K</div>
+      <div class="price">₹10,999 <span class="old-price">₹16,999</span></div>
+    </div>
+
+    <div class="card">
+      <div class="brand">Samsung</div>
+      <div class="info">Awesome Durability</div>
+      <div class="price">₹21,999 <span class="old-price">₹36,999</span></div>
+    </div>
+
+    <div class="card">
+      <div class="brand">POCO</div>
+      <div class="info">50MP Dual SONY Camera</div>
+      <div class="price">₹7,699 <span class="old-price">₹10,999</span></div>
+    </div>
+
+    <div class="card">
+      <div class="brand">realme</div>
+      <div class="info">Smooth 120Hz | Free Charger</div>
+      <div class="price">₹7,699 <span class="old-price">₹10,999</span></div>
+    </div>
+
+    <div class="card">
+      <div class="brand">Samsung</div>
+      <div class="info">5000 mAh Battery</div>
+      <div class="price">₹8,499 <span class="old-price">₹13,999</span></div>
+    </div>
+
+  <div class="card">
+      <div class="brand">POCO</div>
+      <div class="info">50MP Dual SONY Camera</div>
+      <div class="price">₹7,699 <span class="old-price">₹10,999</span></div>
+    </div>
+
+    <div class="card">
+      <div class="brand">realme</div>
+      <div class="info">Smooth 120Hz | Free Charger</div>
+      <div class="price">₹7,699 <span class="old-price">₹10,999</span></div>
+    </div>
+
+    <div class="card">
+      <div class="brand">Samsung</div>
+      <div class="info">5000 mAh Battery</div>
+      <div class="price">₹8,499 <span class="old-price">₹13,999</span></div>
+    </div>
+
+    <div class="card">
+      <div class="brand">Samsung</div>
+      <div class="info">5000 mAh Battery</div>
+      <div class="price">₹8,499 <span class="old-price">₹13,999</span></div>
+    </div>
+
+  </div>
+</body>
+</html>
